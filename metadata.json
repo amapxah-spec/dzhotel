@@ -1,0 +1,7 @@
+{
+  "name": "Nomad Luxury Resort",
+  "description": "A modern, mobile-first resort and hotel booking platform featuring elegant room listings, price transparency, and an AI-powered travel assistant.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
